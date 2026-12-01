@@ -1,0 +1,17 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs y notas internas
+*.log
+CHAT_LOG.md
+
+# Backups y comprimidos
+*.zip
+*.tar.gz
+*.rar
+
+# Editores
+.vscode/
+.idea/

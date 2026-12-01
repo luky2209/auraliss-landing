@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Auraliss | Tratamiento Capilar por Natalia Guerrieri</title>
+  <meta name="description" content="Auraliss, tratamiento capilar personalizado: hidratación, nutrición, reconstrucción, antifrizz, brillo y alisado. Guernica y a domicilio." />
+  <meta name="theme-color" content="#170B10" />
+  <link rel="icon" href="LogoAuraliss.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <script>
+    document.documentElement.classList.remove("no-js");
+    document.documentElement.classList.add("js", "is-loading");
+
+    /*
+      Red de seguridad: solo actúa si script.js no llegó a inicializar la intro.
+      Si el controlador funciona, el velo espera la interacción del usuario.
+    */
+    window.__auralissIntroReady = false;
+    window.setTimeout(function () {
+      if (window.__auralissIntroReady) return;
+
+      document.documentElement.classList.remove("is-loading");
+
+      var preloader = document.getElementById("preloader");
+      if (preloader) {
+        preloader.classList.add("is-done");
+        preloader.setAttribute("aria-hidden", "true");
+      }
+
+      document.querySelectorAll("[data-auraliss-inert]").forEach(function (element) {
+        element.inert = false;
+        element.removeAttribute("inert");
+        element.removeAttribute("data-auraliss-inert");
+      });
+    }, 6000);
+  </script>
+</head>
+<body>
+
+  <!-- ===== Fase 0 · Velo de seda ===== -->
+  <div class="preloader" id="preloader" role="dialog" aria-modal="true" aria-labelledby="preloaderWord" aria-describedby="preloaderHint">
+    <div class="preloader__curtain preloader__curtain--left"></div>
+    <div class="preloader__curtain preloader__curtain--right"></div>
+
+    <div class="preloader__content">
+      <span class="preloader__logo-ring">
+        <img src="LogoAuraliss.webp" alt="" width="96" height="96" />
+      </span>
+      <span class="preloader__word" id="preloaderWord" data-text="AURALISS">AURALISS</span>
+      <span class="preloader__tagline">Tratamiento capilar personalizado</span>
+      <span class="preloader__line" aria-hidden="true"></span>
+
+      <div class="preloader__action">
+        <span class="preloader__hint" id="preloaderHint">Deslizá para entrar</span>
+        <button class="preloader__enter" id="preloaderEnter" type="button">Entrar</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a href="#inicio" class="brand" aria-label="Auraliss, ir al inicio">
+        <span class="brand__logo">
+          <img src="LogoAuraliss.webp" alt="" width="48" height="48" />
+        </span>
+        <span class="brand__name">Auraliss</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#titulos">Títulos</a></li>
+        <li><a href="#servicios">Servicio</a></li>
+        <li><a href="#precios">Precio</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li class="nav-cta">
+          <a class="btn btn--gold btn--sm" href="https://wa.me/5491140712708?text=Hola%20Auraliss%2C%20quiero%20consultar%20por%20un%20turno" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.03c-.24.68-1.42 1.3-1.95 1.35-.53.05-1.03.24-2.9-.6-2.24-1-3.67-3.32-3.78-3.47-.11-.15-.9-1.2-.9-2.29 0-1.09.57-1.62.77-1.85.2-.23.44-.29.59-.29.15 0 .3 0 .43.01.14.01.32-.05.5.38.19.45.65 1.56.71 1.67.06.11.1.24.02.39-.08.15-.15.24-.3.37-.15.13-.31.3-.44.4-.15.13-.3.27-.13.53.17.26.76 1.25 1.63 2.03 1.12.99 2.06 1.3 2.35 1.45.29.15.46.13.63-.08.17-.2.72-.84.91-1.13.19-.29.38-.24.64-.15.26.1 1.65.78 1.93.92.28.14.47.21.54.33.07.12.07.68-.17 1.36Z"/></svg>
+            Reservar
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== Fase 1 · Hero full-bleed ===== -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero__media" aria-hidden="true">
+        <video
+          class="hero__video"
+          id="heroVideo"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+          poster="img/hero-poster.webp"
+          tabindex="-1"
+          disablepictureinpicture
+          disableremoteplayback
+        >
+          <source src="img/VideoPeloMovimiento.mp4" type="video/mp4" />
+        </video>
+        <div class="hero__scrim"></div>
+      </div>
+
+      <div class="hero__inner container">
+        <p class="hero__eyebrow">Tratamiento capilar personalizado</p>
+        <h1 class="hero__title" id="hero-title" tabindex="-1" data-text="AURALISS">AURALISS</h1>
+        <p class="hero__subtitle">
+          Hidratación, nutrición, reconstrucción y alisado con un enfoque cálido y profesional.
+          Cada cabello es único: evalúo el tuyo para darle el tratamiento que realmente necesita.
+        </p>
+      </div>
+
+      <div class="hero__bottom">
+        <div class="hero__actions">
+          <a class="btn btn--glass" href="https://wa.me/5491140712708?text=Hola%20Auraliss%2C%20quiero%20consultar%20por%20un%20turno" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.03c-.24.68-1.42 1.3-1.95 1.35-.53.05-1.03.24-2.9-.6-2.24-1-3.67-3.32-3.78-3.47-.11-.15-.9-1.2-.9-2.29 0-1.09.57-1.62.77-1.85.2-.23.44-.29.59-.29.15 0 .3 0 .43.01.14.01.32-.05.5.38.19.45.65 1.56.71 1.67.06.11.1.24.02.39-.08.15-.15.24-.3.37-.15.13-.31.3-.44.4-.15.13-.3.27-.13.53.17.26.76 1.25 1.63 2.03 1.12.99 2.06 1.3 2.35 1.45.29.15.46.13.63-.08.17-.2.72-.84.91-1.13.19-.29.38-.24.64-.15.26.1 1.65.78 1.93.92.28.14.47.21.54.33.07.12.07.68-.17 1.36Z"/></svg>
+            Reservar por WhatsApp
+          </a>
+          <a class="hero__link" href="#servicios">Ver servicio</a>
+        </div>
+
+        <a class="hero__scroll" href="#sobre-mi" aria-label="Deslizá para entrar a la sección Sobre mí">
+          <span class="hero__scroll-text">Deslizá para entrar</span>
+          <span class="hero__scroll-line" aria-hidden="true"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== Fase 2 · Sobre mí ===== -->
+    <section class="section about" id="sobre-mi">
+      <div class="container about__grid">
+        <div class="about__visual" data-reveal>
+          <figure class="about__frame">
+            <img class="about__img" src="img/FotoNaty.webp" alt="Natalia Guerrieri, creadora de Auraliss" width="956" height="956" loading="lazy" />
+          </figure>
+        </div>
+
+        <div class="about__text" data-reveal>
+          <p class="eyebrow">Sobre mí</p>
+          <h2>Hola, soy Natalia Guerrieri</h2>
+          <p>
+            Soy la creadora de <strong>Auraliss</strong>, un espacio dedicado al cuidado del cabello.
+            Mi pasión es acompañarte a recuperar la salud, el brillo y la suavidad de tu pelo,
+            siempre con el producto adecuado y un trato cercano.
+          </p>
+          <p>
+            Cada tratamiento empieza con una evaluación personalizada: mi objetivo es que salgas
+            sintiéndote cómoda, cuidada y con un cabello que refleje tu mejor versión.
+          </p>
+          <ul class="about-list">
+            <li>Evaluación personalizada de cada cabello</li>
+            <li>Producto y técnica profesional</li>
+            <li>Atención cálida y dedicada</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Títulos ===== -->
+    <section class="section section--powder" id="titulos">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Formación</p>
+          <h2>Mis títulos</h2>
+          <p class="section-sub">Certificaciones que respaldan mi trabajo.</p>
+        </div>
+
+        <div class="cert-wrap" data-reveal>
+          <div class="cert-frame">
+            <img class="cert-img" src="img/Certificado.webp" alt="Certificado de Natalia Guerrieri" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Servicio ===== -->
+    <section class="section" id="servicios">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Nuestro servicio</p>
+          <h2>Tratamiento para cada tipo de cabello</h2>
+          <p class="section-sub">Desde la hidratación diaria hasta la reparación intensa, elegí lo que tu pelo necesita.</p>
+        </div>
+
+        <div class="cards-grid">
+
+          <article class="card" data-reveal>
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11Z"/></svg>
+            </div>
+            <h3>Hidratación profunda</h3>
+            <p>Para cabello seco, áspero u opaco. Devuelve humedad, movimiento y vitalidad.</p>
+          </article>
+
+          <article class="card" data-reveal>
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22c5-3 8-6.5 8-11a8 8 0 1 0-16 0c0 4.5 3 8 8 11Z M12 11V3"/></svg>
+            </div>
+            <h3>Nutrición capilar</h3>
+            <p>Aporta suavidad, mejora la manejabilidad y reduce el frizz con un aceite como el argán o el coco.</p>
+          </article>
+
+          <article class="card" data-reveal>
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v7c0 5 3.4 8.5 8 10 4.6-1.5 8-5 8-10V5l-8-3Z"/></svg>
+            </div>
+            <h3>Reconstrucción capilar</h3>
+            <p>Ideal para cabello debilitado por tintura, decoloración o el uso de herramientas de calor.</p>
+          </article>
+
+          <article class="card" data-reveal>
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h11a3 3 0 1 0-3-3 M3 16h15a3 3 0 1 1-3 3"/></svg>
+            </div>
+            <h3>Control del frizz</h3>
+            <p>Tratamiento antifrizz y sellado de cutícula para un acabado suave y prolijo.</p>
+          </article>
+
+          <article class="card" data-reveal>
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20 M2 12h20 M5 5l14 14 M19 5 5 19"/></svg>
+            </div>
+            <h3>Brillo y gloss</h3>
+            <p>Baño de brillo y laminado cosmético para una luminosidad y un tacto sedoso.</p>
+          </article>
+
+          <article class="card" data-reveal>
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg>
+            </div>
+            <h3>Alisado y peinado</h3>
+            <p>Alisado capilar, brushing profesional y planchita con protector térmico.</p>
+          </article>
+
+        </div>
+
+        <p class="services-note" data-reveal>También: tratamiento proteico, ácido hialurónico, cuidado del cabello teñido, decolorado y rubio, y sellado de puntas.</p>
+      </div>
+    </section>
+
+    <!-- ===== Precio ===== -->
+    <section class="section section--powder" id="precios">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Precio y promo</p>
+          <h2>Combo pensado para vos</h2>
+          <p class="section-sub">Elegí el tratamiento según el estado de tu cabello y tu presupuesto. El valor se informa al consultar.</p>
+        </div>
+
+        <div class="price-grid">
+          <article class="price-card" data-reveal>
+            <h3>Nutrición Express</h3>
+            <p>Diagnóstico básico, nutrición y secado.</p>
+            <span class="price">A consultar</span>
+          </article>
+
+          <article class="price-card price-card--featured" data-reveal>
+            <span class="price-tag">Más elegido</span>
+            <h3>Hidratación Premium</h3>
+            <p>Hidratación profunda y brushing.</p>
+            <span class="price">A consultar</span>
+          </article>
+
+          <article class="price-card" data-reveal>
+            <h3>Reparación Intensiva</h3>
+            <p>Reconstrucción y acondicionamiento.</p>
+            <span class="price">A consultar</span>
+          </article>
+
+          <article class="price-card" data-reveal>
+            <h3>Brillo Total</h3>
+            <p>Baño de brillo, protector térmico y acabado.</p>
+            <span class="price">A consultar</span>
+          </article>
+
+          <article class="price-card" data-reveal>
+            <h3>Control Frizz</h3>
+            <p>Tratamiento antifrizz y brushing.</p>
+            <span class="price">A consultar</span>
+          </article>
+
+          <article class="price-card" data-reveal>
+            <h3>Rescate del Rubio</h3>
+            <p>Cuidado para cabello decolorado y matización si hace falta.</p>
+            <span class="price">A consultar</span>
+          </article>
+
+          <article class="price-card" data-reveal>
+            <h3>Puntas Cuidadas</h3>
+            <p>Tratamiento cosmético de puntas y recomendaciones de mantenimiento.</p>
+            <span class="price">A consultar</span>
+          </article>
+        </div>
+
+        <div class="domicilio-note" data-reveal>
+          <strong>Servicio a domicilio:</strong> Auraliss también se traslada a tu casa, con un recargo por kilómetro recorrido. <em>(Se confirma al coordinar el turno.)</em>
+          Además, atiendo en mi domicilio en Guernica.
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Galería ===== -->
+    <section class="section" id="galeria">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Galería</p>
+          <h2>Antes y después reales</h2>
+          <p class="section-sub">Cada foto muestra el antes y el después de un tratamiento real.</p>
+        </div>
+
+        <div class="gallery-grid">
+
+          <div class="gallery-slider" data-before="img/Antes1.webp" data-after="img/Despues1.webp" role="slider" tabindex="0" aria-label="Comparación antes y después 1" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" data-reveal>
+            <img class="gallery-slider__after" src="img/Despues1.webp" alt="Después del tratamiento 1" loading="lazy" />
+            <img class="gallery-slider__before" src="img/Antes1.webp" alt="Antes del tratamiento 1" loading="lazy" />
+            <span class="gallery-slider__divider" aria-hidden="true"></span>
+            <span class="gallery-slider__handle" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/><path d="M9 6l6 6-6 6"/></svg>
+            </span>
+            <span class="gallery-slider__label gallery-slider__label--before">Antes</span>
+            <span class="gallery-slider__label gallery-slider__label--after">Después</span>
+          </div>
+
+          <div class="gallery-slider" data-before="img/Antes2.webp" data-after="img/Despues2.webp" role="slider" tabindex="0" aria-label="Comparación antes y después 2" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" data-reveal>
+            <img class="gallery-slider__after" src="img/Despues2.webp" alt="Después del tratamiento 2" loading="lazy" />
+            <img class="gallery-slider__before" src="img/Antes2.webp" alt="Antes del tratamiento 2" loading="lazy" />
+            <span class="gallery-slider__divider" aria-hidden="true"></span>
+            <span class="gallery-slider__handle" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/><path d="M9 6l6 6-6 6"/></svg>
+            </span>
+            <span class="gallery-slider__label gallery-slider__label--before">Antes</span>
+            <span class="gallery-slider__label gallery-slider__label--after">Después</span>
+          </div>
+
+          <div class="gallery-slider" data-before="img/Antes3.webp" data-after="img/Despues3.webp" role="slider" tabindex="0" aria-label="Comparación antes y después 3" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" data-reveal>
+            <img class="gallery-slider__after" src="img/Despues3.webp" alt="Después del tratamiento 3" loading="lazy" />
+            <img class="gallery-slider__before" src="img/Antes3.webp" alt="Antes del tratamiento 3" loading="lazy" />
+            <span class="gallery-slider__divider" aria-hidden="true"></span>
+            <span class="gallery-slider__handle" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/><path d="M9 6l6 6-6 6"/></svg>
+            </span>
+            <span class="gallery-slider__label gallery-slider__label--before">Antes</span>
+            <span class="gallery-slider__label gallery-slider__label--after">Después</span>
+          </div>
+
+          <div class="gallery-slider" data-before="img/Antes4.webp" data-after="img/Despues4.webp" role="slider" tabindex="0" aria-label="Comparación antes y después 4" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" data-reveal>
+            <img class="gallery-slider__after" src="img/Despues4.webp" alt="Después del tratamiento 4" loading="lazy" />
+            <img class="gallery-slider__before" src="img/Antes4.webp" alt="Antes del tratamiento 4" loading="lazy" />
+            <span class="gallery-slider__divider" aria-hidden="true"></span>
+            <span class="gallery-slider__handle" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/><path d="M9 6l6 6-6 6"/></svg>
+            </span>
+            <span class="gallery-slider__label gallery-slider__label--before">Antes</span>
+            <span class="gallery-slider__label gallery-slider__label--after">Después</span>
+          </div>
+
+          <div class="gallery-slider" data-before="img/Antes5.webp" data-after="img/Despues5.webp" role="slider" tabindex="0" aria-label="Comparación antes y después 5" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" data-reveal>
+            <img class="gallery-slider__after" src="img/Despues5.webp" alt="Después del tratamiento 5" loading="lazy" />
+            <img class="gallery-slider__before" src="img/Antes5.webp" alt="Antes del tratamiento 5" loading="lazy" />
+            <span class="gallery-slider__divider" aria-hidden="true"></span>
+            <span class="gallery-slider__handle" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/><path d="M9 6l6 6-6 6"/></svg>
+            </span>
+            <span class="gallery-slider__label gallery-slider__label--before">Antes</span>
+            <span class="gallery-slider__label gallery-slider__label--after">Después</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contacto ===== -->
+    <section class="section contact" id="contacto">
+      <div class="container">
+        <div class="section-head section-head--light" data-reveal>
+          <p class="eyebrow eyebrow--light">Contacto</p>
+          <h2>Reservá tu turno</h2>
+          <p class="section-sub">Escribime por WhatsApp o Instagram y coordiná el mejor momento.</p>
+        </div>
+
+        <div class="contact-grid">
+
+          <div class="contact-info" data-reveal>
+            <a class="contact-item" href="https://wa.me/5491140712708?text=Hola%20Auraliss%2C%20quiero%20consultar%20por%20un%20turno" target="_blank" rel="noopener">
+              <span class="contact-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.03c-.24.68-1.42 1.3-1.95 1.35-.53.05-1.03.24-2.9-.6-2.24-1-3.67-3.32-3.78-3.47-.11-.15-.9-1.2-.9-2.29 0-1.09.57-1.62.77-1.85.2-.23.44-.29.59-.29.15 0 .3 0 .43.01.14.01.32-.05.5.38.19.45.65 1.56.71 1.67.06.11.1.24.02.39-.08.15-.15.24-.3.37-.15.13-.31.3-.44.4-.15.13-.3.27-.13.53.17.26.76 1.25 1.63 2.03 1.12.99 2.06 1.3 2.35 1.45.29.15.46.13.63-.08.17-.2.72-.84.91-1.13.19-.29.38-.24.64-.15.26.1 1.65.78 1.93.92.28.14.47.21.54.33.07.12.07.68-.17 1.36Z"/></svg>
+              </span>
+              <span class="contact-text">
+                <strong>WhatsApp</strong>
+                <span>11 4071-2708</span>
+              </span>
+            </a>
+
+            <a class="contact-item" href="https://www.instagram.com/aura_liss2026/" target="_blank" rel="noopener">
+              <span class="contact-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.25.07 1.63.07 4.81s-.01 3.56-.07 4.81c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.25.06-1.63.07-4.85.07s-3.6-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.21 15.56 2.2 15.18 2.2 12s.01-3.56.07-4.81c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.4 2.21 8.78 2.2 12 2.2Zm0 3.05A6.75 6.75 0 1 0 18.75 12 6.75 6.75 0 0 0 12 5.25Zm0 11.13A4.38 4.38 0 1 1 16.38 12 4.38 4.38 0 0 1 12 16.38Zm6.98-11.4a1.58 1.58 0 1 1-1.58-1.58 1.58 1.58 0 0 1 1.58 1.58Z"/></svg>
+              </span>
+              <span class="contact-text">
+                <strong>Instagram</strong>
+                <span>@aura_liss2026</span>
+              </span>
+            </a>
+
+            <div class="contact-item contact-item--static">
+              <span class="contact-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7Zm0 9.5A2.5 2.5 0 1 1 14.5 9 2.5 2.5 0 0 1 12 11.5Z"/></svg>
+              </span>
+              <span class="contact-text">
+                <strong>Ubicación</strong>
+                <span>Guernica · También a domicilio</span>
+              </span>
+            </div>
+
+            <a class="btn btn--gold contact-btn" href="https://wa.me/5491140712708?text=Hola%20Auraliss%2C%20quiero%20consultar%20por%20un%20turno" target="_blank" rel="noopener">
+              Reservar por WhatsApp
+            </a>
+          </div>
+
+          <div class="contact-map" data-reveal>
+            <iframe
+              title="Ubicación de Auraliss en Guernica"
+              src="https://www.google.com/maps?q=Guernica,%20Buenos%20Aires,%20Argentina&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#inicio" class="brand" aria-label="Auraliss, ir al inicio">
+          <span class="brand__logo">
+            <img src="LogoAuraliss.webp" alt="" width="48" height="48" />
+          </span>
+          <span class="brand__name">Auraliss</span>
+        </a>
+        <p>Tratamiento capilar con calidez y dedicación.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://wa.me/5491140712708" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://www.instagram.com/aura_liss2026/" target="_blank" rel="noopener">Instagram</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Auraliss · Natalia Guerrieri. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- ===== Asistente Liss · Chatbot ===== -->
+  <div class="chatbot">
+    <button
+      class="chatbot-toggle"
+      id="chatToggle"
+      type="button"
+      aria-label="Abrir chat con Liss"
+      aria-expanded="false"
+      aria-controls="chatPanel"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.9 3 3 6.5 3 11c0 2.1.9 4 2.4 5.4L4.5 20l3.9-1.4c1.1.4 2.3.6 3.6.6 5.1 0 9-3.5 9-8.2S17.1 3 12 3Z"/></svg>
+    </button>
+
+    <section class="chatbot-panel" id="chatPanel" role="dialog" aria-label="Chat con Liss" hidden>
+      <header class="chatbot-header">
+        <span class="chatbot-avatar" aria-hidden="true">L</span>
+        <span class="chatbot-header-text">
+          <strong>Liss</strong>
+          <small>Asistente de Auraliss</small>
+        </span>
+        <button class="chatbot-close" id="chatClose" type="button" aria-label="Cerrar chat">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </header>
+
+      <div class="chatbot-messages" id="chatMessages" role="log"></div>
+
+      <div class="chatbot-quick" id="chatQuick" aria-label="Respuestas rápidas"></div>
+
+      <form class="chatbot-form" id="chatForm">
+        <label class="visually-hidden" for="chatInput">Escribí tu mensaje</label>
+        <input id="chatInput" name="mensaje" type="text" autocomplete="off" maxlength="200" placeholder="Escribí tu mensaje⬦" />
+        <button class="chatbot-send" type="submit" aria-label="Enviar mensaje">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 21 3l-8.5 18-2-7.5L3 11.5Z"/></svg>
+        </button>
+      </form>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
