@@ -2,6 +2,10 @@
 
 Sitio oficial de **Auraliss**, el emprendimiento de tratamientos capilares de Natalia Guerrieri (Guernica, Buenos Aires). La página presenta los servicios, la galería de antes/después, la ubicación y los canales de contacto, con un asistente virtual ("Liss") que responde preguntas frecuentes.
 
+## Demo
+
+- **Sitio en vivo:** https://auraliss-naty.netlify.app
+
 ## Stack
 
 - HTML, CSS y JavaScript vanilla (sin frameworks ni build)
